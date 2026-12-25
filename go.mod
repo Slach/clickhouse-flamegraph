@@ -1,6 +1,6 @@
 module github.com/Slach/clickhouse-flamegraph
 
-go 1.24
+go 1.26
 
 require (
 	github.com/araddon/dateparse v0.0.0-20210429162001-6b43995a97de
@@ -8,7 +8,7 @@ require (
 	github.com/pkg/errors v0.9.1
 	github.com/rs/zerolog v1.35.0
 	github.com/urfave/cli/v2 v2.27.7
-	github.com/urfave/cli/v3 v3.8.0
+	github.com/urfave/cli/v3 v3.16.3
 )
 
 require (
